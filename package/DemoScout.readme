@@ -1,0 +1,190 @@
+Short:        Find, download and play Amiga demos
+Author:       Isra Ortuño (Gogeta) - Amigatronics
+Uploader:     amigatronics@amigatronics.com (Isra Ortuño)
+Type:         util/misc
+Version:      1.0
+Architecture: m68k-amigaos >= 3.0.0
+Requires:     68020+, RTG 15 bit+, TCP/IP, AmiSSL 6.1+
+Distribution: Aminet
+
+
+                             DemoScout 1.0
+                 The demoscene on your Amiga, one click away
+
+
+WHAT IS IT?
+-----------
+DemoScout is a demo DOWNLOADER and a demo PLAYER in one program.
+
+It finds Amiga demos on the Internet, downloads and unpacks them, and
+plays them for you. No archives to unpack by hand, nothing to configure:
+choose a demo, press Play and watch it.
+
+It can play a demo in two ways, and you choose which:
+
+  * NATIVE     The demo runs directly on your Amiga, with its own
+               hardware and at full screen, as its authors intended.
+
+  * EMULATION  The demo runs inside DemoScout, on an emulated Amiga 500
+               or Amiga 1200, in the player window or at full screen.
+               Workbench stays alive, so you can enjoy demos while you
+               go on working.
+
+Choose Auto and DemoScout picks the way for each demo.
+
+DemoScout is not a WHDLoad front end and does not need WHDLoad. It has
+no demos inside: they are downloaded from the public links listed at
+pouet.net, and all of them belong to their authors.
+
+
+WHAT YOU NEED
+-------------
+  - AmigaOS 3.0 or newer and a 68020 processor or better
+  - A Workbench on a graphics card (RTG), in 15 bits or more
+  - An Internet connection (any TCP/IP stack)
+  - AmiSSL 6.1 or newer (the installer can download it for you)
+
+RECOMMENDED: a PiStorm. It is not required, but it is the best way to
+enjoy DemoScout, because the emulation mode needs a very fast processor.
+Even with a Raspberry Pi 3A+, on an A1200, the demos we have measured
+average about 97 % of full speed; only the heaviest scenes slow down.
+A Pi 4 or CM4 gives more room.
+
+Without a PiStorm you can still find, download and play demos in native
+mode. On classic accelerators the emulation will be too slow.
+
+Optional:
+  - A Kickstart 1.3 file, for Amiga 500 demos (see below)
+  - AHI, to hear the emulated demos through a sound card
+  - XPK, needed by a few old demos
+The installer can download AHI and XPK too.
+
+
+INSTALLATION
+------------
+Double-click on Install and follow the steps. It checks what your Amiga
+has and offers to download what is missing.
+
+KICKSTART: DemoScout comes without any Kickstart, because they are
+copyrighted. For Amiga 1200 demos it uses the one in your own Amiga. For
+Amiga 500 demos, copy your Kickstart 1.3 file to the ROMs drawer; any
+name will do. Without it those demos are emulated on an Amiga 1200:
+slower, and some look wrong.
+
+
+FINDING DEMOS
+-------------
+  Latest     The newest Amiga releases, updated from pouet.net
+  Search     By title, group or party, and by years
+  Saved      The demos you have already downloaded, sorted by
+             download, title, group or year
+  Playlist   Your own lists
+
+  - Filters: AGA, OCS/ECS, PPC, demos, intros and others
+  - Screenshot, group, party, date, votes and credits of each demo
+  - Favourites: click on the star
+  - Downloads are kept tidy, in drawers by group and demo
+  - Unpacks ZIP, LHA and DMS, and reads ADF disks
+
+
+PLAYING DEMOS
+-------------
+  - Player with an LCD display and optional scanlines
+  - Full screen for the emulated demos
+  - Mini player: a small strip with a folding picture, to keep a demo
+    playing in a corner
+  - Playlists: in order or shuffled, with a time limit if you want.
+    DemoScout downloads what is missing and plays one after another
+  - Speed meter for the emulation
+  - Sound through Paula or AHI in the emulation
+
+Demos for both AGA and OCS/ECS: click on the label of the machine you
+want before you press Play.
+
+BOOT DISKS: many demos are disks that start by themselves. In emulation
+they just play. In native mode DemoScout writes the disk to a real
+floppy in DF0: and restarts the Amiga from it. It always asks first.
+Everything on that floppy is erased, and so is any unsaved work when the
+Amiga restarts. You can also save the ADF, for example for a Gotek.
+
+Keys:
+  Return, Space    Play or stop
+  Cursor up/down   Previous or next demo in the list
+  F                Full screen (emulation)
+  N                Next demo
+  Esc              Stop the demo, or leave the full screen
+
+
+GOOD TO KNOW
+------------
+  - In native mode a demo takes over the whole Amiga. Some old ones do
+    not give it back, or hang. Save your work first.
+  - The emulated processor is a 68020 without FPU. Demos that need a
+    68040 or 68060 can only run in native mode, on an Amiga that has it.
+  - In emulation only the first disk of a demo is used, so demos with
+    several disks may stop when they ask for the next one.
+  - If you use the Wi-Fi of the PiStorm, keep it connected while you
+    watch demos in emulation. In our tests, with no connection there was
+    a short hiccup every minute.
+  - Real PowerPC demos need a PowerPC with WarpOS. PiStorm cannot
+    emulate it yet.
+
+
+HOW TO REPORT A PROBLEM
+-----------------------
+  1. Open Preferences and set "Log, to report problems" to On.
+  2. Play the demo that fails, in Emulation, and leave it for two or three
+     minutes, or until the bad part is over. Then stop it.
+  3. Send the file with its name, from the Logs drawer of DemoScout, to
+     amigatronics@amigatronics.com and tell us what you saw.
+
+The log has the demo, your processor, Kickstart and screen size, and the
+speed of the emulation. Nothing personal is written, and DemoScout never
+sends anything by itself. If the problem is in native mode, just write
+to us with the name of the demo and your Amiga model.
+
+
+UPDATES, LANGUAGES AND SKINS
+----------------------------
+DemoScout tells you when there is a new version and can install it from
+Preferences. Your demos, lists and settings are kept.
+
+Languages: English, Spanish, German, Italian, French, Catalan, Galician,
+Basque and Polish. They are plain text files, and so are the skins, so
+you can make your own.
+
+
+CREDITS
+-------
+DemoScout by Isra Ortuño (Gogeta) - Amigatronics, written with the help
+of Claude (Anthropic AI).
+
+Betatesters: Tolki3n, Oscar Raventos
+
+Demo data, screenshots and credits: pouet.net
+The emulator, DemoUAE, is based on E-UAE, by Bernd Schmidt, Richard
+Drummond and many others.
+Also inside: stb_image by Sean Barrett, xDMS, and the fonts
+Exo 2 and Orbitron (SIL Open Font License).
+
+And thanks to all the demosceners. Without you there would be nothing
+to watch.
+
+
+LICENCE
+-------
+Free software, under the GNU General Public License version 2. It comes
+with no warranty of any kind. The full source code of DemoScout and
+DemoUAE is at:
+
+  https://github.com/Amigatronics/DemoScout
+
+
+CONTACT
+-------
+  amigatronics@amigatronics.com
+  https://amigatronics.com        (Spanish)
+  https://en.amigatronics.com     (English)
+
+If you like DemoScout you can buy us a coffee:
+  https://ko-fi.com/amigatronics

@@ -1,0 +1,471 @@
+# Deutsch
+Latest
+Neu
+Search
+Suche
+Saved
+Gespeichert
+Stopping...
+Wird gestoppt...
+Playlist
+Liste
+All
+Alle
+Auto
+Auto
+Native
+Nativ
+Emulation
+Emulation
+Types
+Typen
+Demos
+Demos
+Intros
+Intros
+Others
+Andere
+Download
+Laden
+Downloaded
+Geladen
+Cancel
+Abbrechen
+Open drawer
+Schublade
+Play all
+Alle
+Stop
+Stopp
+Shuffle
+Zufall
+No limit
+Ohne Limit
+Recent
+Neueste
+Year
+Jahr
+Sorted by: 
+Sortiert nach: 
+Clear
+Leeren
+Add all
+Hinzu
+Save
+Sichern
+Open
+Öffnen
+OK
+OK
+Delete?
+Löschen?
+Name: 
+Name: 
+Not saved
+Nicht gesichert
+Find a demo...
+Demo suchen...
+Pick a demo from the list
+Wähle eine Demo aus der Liste
+No screenshot
+Kein Bild
+Loading...
+Lade...
+by 
+von 
+ by 
+ von 
+ BY 
+ VON 
+ up   
+ gut   
+ so-so   
+ mittel   
+ down
+ schlecht
+No credits on Pouet for this production
+Keine Credits auf Pouet für diese Produktion
+No saved playlists yet
+Noch keine Listen gesichert
+Asking Pouet...
+Frage Pouet...
+Nothing with this filter
+Nichts mit diesem Filter
+Press + on a demo to add it here
+Mit + kommt eine Demo hierher
+Click a star to keep a demo here
+Mit dem Stern kommt sie hierher
+Nothing downloaded yet
+Noch nichts geladen
+Type a name and press Return
+Namen eingeben und Return drücken
+No connection
+Keine Verbindung
+Nothing here
+Hier ist nichts
+NOW PLAYING: 
+LÄUFT: 
+PLAYING: 
+LÄUFT: 
+UNPACKING 
+ENTPACKE 
+LOADING 
+LADE 
+NEXT DEMO IN 
+NÄCHSTE DEMO IN 
+READY: 
+BEREIT: 
+READY (NATIVE): 
+BEREIT (NATIV): 
+DEMOSCOUT - PICK A DEMO
+DEMOSCOUT - WÄHLE EINE DEMO
+Fresh on the Amiga:   
+Neu auf dem Amiga:   
+Welcome to DemoScout
+Willkommen bei DemoScout
+Downloading...
+Lade herunter...
+Searching...
+Suche...
+Getting the latest Amiga demos...
+Hole die neuesten Amiga-Demos...
+Cancelling...
+Breche ab...
+ latest Amiga productions from Pouet
+ neueste Amiga-Produktionen auf Pouet
+ Amiga productions found
+ Amiga-Produktionen gefunden
+Saved in 
+Gesichert in 
+Running 
+Starte 
+The demo has finished
+Die Demo ist zu Ende
+A demo is already running
+Es läuft schon eine Demo
+A demo is still running: end it before closing DemoScout
+Es läuft noch eine Demo: beende sie, bevor du DemoScout schließt
+End the demo on screen first
+Beende zuerst die laufende Demo
+Could not start the demo
+Die Demo konnte nicht gestartet werden
+The demo is not there any more
+Die Demo ist nicht mehr da
+The drawer is not there any more
+Die Schublade ist nicht mehr da
+This production has no download link
+Diese Produktion hat keinen Download-Link
+Added to the playlist
+Zur Liste hinzugefügt
+All added to the playlist
+Alle zur Liste hinzugefügt
+: out of the playlist
+: aus der Liste entfernt
+: in your favorites
+: in deinen Favoriten
+: out of your favorites
+: aus den Favoriten entfernt
+Playlist started
+Liste gestartet
+Playlist stopped
+Liste gestoppt
+Playlist stopped. The demo on screen has to be ended by hand
+Liste gestoppt. Die laufende Demo musst du selbst beenden
+Playlist cleared
+Liste geleert
+Playlist deleted
+Liste gelöscht
+Playlist saved: 
+Liste gesichert: 
+Playlist opened: 
+Liste geöffnet: 
+The playlist could not be saved
+Die Liste konnte nicht gesichert werden
+Type a name for the playlist and press Return
+Namen für die Liste eingeben und Return drücken
+That name is already used. Press Return again to replace it
+Der Name ist schon vergeben. Nochmal Return zum Ersetzen
+The current list is not saved. Click again to open this one anyway
+Die aktuelle Liste ist nicht gesichert. Nochmal klicken, um diese zu öffnen
+Stop the playlist first
+Stoppe zuerst die Liste
+Time is up: next demo
+Zeit ist um: nächste Demo
+The playlist stopped: none of its demos can be launched here
+Liste gestoppt: keine der Demos läuft hier
+Skipped: this demo cannot be launched here
+Übersprungen: diese Demo läuft hier nicht
+Skipped: not in the lists any more
+Übersprungen: nicht mehr in den Listen
+Skipped: no download link
+Übersprungen: kein Download-Link
+Skipped: no connection
+Übersprungen: keine Verbindung
+Shuffle on
+Zufall an
+Shuffle off
+Zufall aus
+Scanlines off
+Scanlines aus
+Scanlines: soft
+Scanlines: schwach
+Scanlines: strong
+Scanlines: stark
+Playlist: no time limit
+Liste: ohne Zeitlimit
+Playlist: time limit for the emulated demos
+Liste: Zeitlimit für emulierte Demos
+Auto: old demos and boot disks in the emulator, the rest native
+Auto: alte Demos und Bootdisks im Emulator, der Rest nativ
+Native: demos take over the whole Amiga
+Nativ: Demos übernehmen den ganzen Amiga
+Emulation: demos run here, inside the player
+Emulation: Demos laufen hier im Player
+Click the picture for the left button. Esc: stop, N: next, F: full screen
+Klick ins Bild: linke Taste. Esc: Stopp, N: nächste, F: Vollbild
+This demo asks for a faster processor: if it fails here, try Native mode
+Diese Demo braucht einen schnelleren Prozessor: sonst Nativ versuchen
+This demo needs XPK, and it is not installed on this Amiga
+Diese Demo braucht XPK, das auf diesem Amiga fehlt
+Log, to report problems
+Protokoll für Fehler
+On
+Ein
+XPK, for some old demos
+XPK, für alte Demos
+Installed
+Installiert
+Install
+Installieren
+XPK is already installed
+XPK ist schon installiert
+XPK is installed
+XPK ist installiert
+Downloading XPK...
+XPK wird geladen...
+LOADING XPK
+LADE XPK
+INSTALLING XPK
+INSTALLIERE XPK
+The XPK package is not the expected one: nothing was changed
+Unerwartetes XPK-Paket: nichts wurde geändert
+XPK is a set of free libraries that some old demos use to unpack their files.\n\nDownload it from Aminet (about 220 KB) and install it now?
+XPK sind freie Bibliotheken, mit denen manche alte Demos ihre Dateien entpacken.\n\nJetzt aus dem Aminet laden (etwa 220 KB) und installieren?
+This demo needs XPK, a set of free libraries to unpack its files,\nand it is not installed on this Amiga.\n\nDownload it from Aminet (about 220 KB) and install it now?
+Diese Demo braucht XPK, freie Bibliotheken zum Entpacken ihrer Dateien.\nAuf diesem Amiga fehlt es.\n\nJetzt aus dem Aminet laden (etwa 220 KB) und installieren?
+The emulator could not start this demo
+Der Emulator konnte diese Demo nicht starten
+This demo does not fit in the disk of the emulator: try it in Native mode
+Diese Demo passt nicht auf die Disk des Emulators: versuche es nativ
+The path of this demo is too long
+Der Pfad dieser Demo ist zu lang
+Not enough memory for the emulator
+Nicht genug Speicher für den Emulator
+DemoUAE, the emulator, is missing from the drawer of DemoScout
+DemoUAE, der Emulator, fehlt in der Schublade von DemoScout
+Opening en.amigatronics.com in your browser
+Öffne en.amigatronics.com im Browser
+Our web site: https://en.amigatronics.com  (openurl.library or a browser is missing)
+Unsere Website: https://en.amigatronics.com  (openurl.library oder ein Browser fehlt)
+Preferences
+Einstellungen
+Language
+Sprache
+Run demos in
+Demos starten
+Time per demo in playlists
+Zeit pro Demo in Listen
+Emulated demos
+Emulierte Demos
+In the window
+Im Fenster
+Full screen
+Vollbild
+Emulation: full screen. Esc or F goes back to the window
+Emulation: Vollbild. Esc oder F führt zurück ins Fenster
+The full screen could not be opened
+Vollbild konnte nicht geöffnet werden
+Scanlines
+Scanlines
+Skin
+Skin
+Default
+Standard
+Off
+Aus
+Soft
+Schwach
+Strong
+Stark
+Visit our web site
+Unsere Website
+The demoscene on your Amiga, one click away.\nBrowse, download and watch demos without leaving the Workbench.
+Die Demoszene auf deinem Amiga, nur einen Klick entfernt.\nDemos suchen, laden und ansehen, ohne die Workbench zu verlassen.
+Demos, pictures and credits: pouet.net and scene.org\nEmulator based on E-UAE, by Bernd Schmidt, Richard Drummond and others\nFree software, GNU General Public License
+Demos, Bilder und Credits: pouet.net und scene.org\nEmulator basiert auf E-UAE von Bernd Schmidt, Richard Drummond und anderen\nFreie Software, GNU General Public License
+This demo needs WarpOS, and it is not installed on this Amiga.\nYour PowerPC card is there: install WarpUP and try again.
+Diese Demo braucht WarpOS, das hier nicht installiert ist.\nDie PowerPC-Karte ist da: installiere WarpUP und versuche es erneut.
+This demo is for PowerPC (WarpOS), and this Amiga has no PowerPC running WarpOS.\nPiStorm cannot emulate PowerPC yet. WinUAE can, with a PowerPC card set up.
+Diese Demo ist für PowerPC (WarpOS), und dieser Amiga hat keinen PowerPC mit WarpOS.\nPiStorm kann PowerPC noch nicht emulieren. WinUAE kann es, mit PowerPC-Karte.
+This is a PowerPC program for PowerUP, MorphOS or AmigaOS 4.\nIt cannot run on this system.
+Das ist ein PowerPC-Programm für PowerUP, MorphOS oder AmigaOS 4.\nEs läuft auf diesem System nicht.
+This disk will be recorded on the floppy in DF0:, which will be erased,\nand then the Amiga will restart. Unsaved work will be lost.\n\nPut in an 880 KB floppy without write protection.\nTo come back, take the floppy out and restart.\n\nWith a Gotek, choose a writable image, or save the ADF for its USB stick.
+Diese Disk wird auf die Diskette in DF0: geschrieben, die dabei gelöscht wird.\nDanach startet der Amiga neu. Nicht gespeicherte Arbeit geht verloren.\n\nLege eine 880-KB-Diskette ohne Schreibschutz ein.\nZum Zurückkehren die Diskette herausnehmen und neu starten.\n\nMit einem Gotek: beschreibbares Image wählen oder das ADF für den USB-Stick speichern.
+Save ADF
+ADF speichern
+Saving the ADF...
+ADF wird gespeichert...
+The ADF is in the drawer of the demo
+Das ADF liegt in der Schublade der Demo
+The ADF could not be saved: is the disk full?
+Das ADF konnte nicht gespeichert werden: Ist die Platte voll?
+The disk of this demo could not be read
+Die Disk dieser Demo konnte nicht gelesen werden
+This disk has a special format: it can only be seen in Emulation
+Diese Disk hat ein Sonderformat: nur in der Emulation zu sehen
+There is no floppy drive DF0: on this Amiga
+Dieser Amiga hat kein Diskettenlaufwerk DF0:
+There is no floppy in DF0:\nPut one in and try again.
+In DF0: ist keine Diskette.\nLege eine ein und versuche es noch einmal.
+The floppy in DF0: is write protected.\nClose its tab and try again.
+Die Diskette in DF0: ist schreibgeschützt.\nSchließe den Schieber und versuche es noch einmal.
+The floppy in DF0: is high density.\nUse a normal one, of 880 KB.
+Die Diskette in DF0: ist eine HD-Diskette.\nNimm eine normale mit 880 KB.
+Cancelled: the floppy is half recorded
+Abgebrochen: die Diskette ist nur halb beschrieben
+The floppy could not be recorded: it seems damaged.\nTry another one.
+Die Diskette ließ sich nicht beschreiben: sie scheint defekt.\nVersuche eine andere.
+Recording the floppy: do not take it out
+Diskette wird beschrieben: nicht herausnehmen
+RECORDING DISK
+SCHREIBE DISKETTE
+There is no Kickstart 3.x in the ROMs drawer
+Kein Kickstart 3.x in der Schublade ROMs
+There is no Kickstart 1.3 in the ROMs drawer
+Kein Kickstart 1.3 in der Schublade ROMs
+This demo will be emulated on an Amiga 1200 (AGA)
+Diese Demo läuft emuliert auf einem Amiga 1200 (AGA)
+This demo will be emulated on an Amiga 500 (OCS)
+Diese Demo läuft emuliert auf einem Amiga 500 (OCS)
+This disk needs the emulator, and there is no Kickstart for it.\nPut a Kickstart 1.3 or 3.1 file in the ROMs drawer of DemoScout.
+Diese Disk braucht den Emulator, und es gibt kein Kickstart dafür.\nLege ein Kickstart 1.3 oder 3.1 in die Schublade ROMs von DemoScout.
+There is no Amiga program inside this download.\nOpen its drawer to see what it brings.
+In diesem Download ist kein Amiga-Programm.\nÖffne die Schublade, um zu sehen, was drin ist.
+PowerPC card found, but WarpOS is not installed yet.\nInstall WarpUP to run the PowerPC demos.
+PowerPC-Karte gefunden, aber WarpOS ist noch nicht installiert.\nInstalliere WarpUP für die PowerPC-Demos.
+No PowerPC found on this Amiga.\nPiStorm cannot emulate it yet, so real PowerPC demos will not run here.\nYou can still browse them, and the ones for 68k with a graphics card do work.
+Kein PowerPC in diesem Amiga.\nPiStorm kann ihn noch nicht emulieren, echte PowerPC-Demos laufen hier nicht.\nDu kannst sie ansehen, und die für 68k mit Grafikkarte laufen.
+Title
+Titel
+Group
+Gruppe
+Party
+Party
+Find a group...
+Gruppe suchen...
+Find a party...
+Party suchen...
+Party and, if you like, the year: Revision 2019
+Party und, wenn du willst, das Jahr: Revision 2019
+Type the name of a group and press Return
+Gruppennamen eingeben und Return drücken
+Years
+Jahre
+From
+Von
+To
+Bis
+Any
+Alle
+No Amiga productions by that group
+Keine Amiga-Produktionen von dieser Gruppe
+No Amiga productions at that party
+Keine Amiga-Produktionen auf dieser Party
+No party with that name
+Keine Party mit diesem Namen
+Updates
+Aktualisierung
+Check now
+Jetzt suchen
+Checking...
+Suche läuft...
+Up to date
+Aktuell
+Install version 
+Installiere 
+Installing...
+Installiere...
+Restart DemoScout
+DemoScout neu starten
+ is out: you can install it in Preferences
+ ist da: Installation in den Einstellungen
+No version published yet
+Noch keine Version veröffentlicht
+DemoScout is up to date
+DemoScout ist aktuell
+DemoScout is updated: restart it to use the new version
+DemoScout ist aktualisiert: bitte neu starten
+The update is damaged: nothing was changed
+Die Aktualisierung ist beschädigt: nichts wurde geändert
+Opening ko-fi.com/amigatronics in your browser. Thank you!
+Öffne ko-fi.com/amigatronics im Browser. Danke!
+Thank you! https://ko-fi.com/amigatronics  (openurl.library or a browser is missing)
+Danke! https://ko-fi.com/amigatronics  (openurl.library oder ein Browser fehlt)
+The demo has finished. Average speed: 
+Die Demo ist zu Ende. Durchschnittstempo: 
+. It would run smoother on a Pi 4 or CM4
+. Mit Pi 4 oder CM4 liefe sie flüssiger
+Something went wrong
+Etwas ist schiefgegangen
+No TCP/IP stack (bsdsocket.library)
+Kein TCP/IP-Stack (bsdsocket.library)
+AmiSSL 6 is not installed
+AmiSSL 6 ist nicht installiert
+AmiSSL 6.1 or newer is needed
+AmiSSL 6.1 oder neuer wird benötigt
+Out of memory
+Zu wenig Speicher
+Cancelled
+Abgebrochen
+Connection lost
+Verbindung verloren
+The server stopped answering
+Der Server antwortet nicht mehr
+Incomplete download
+Download unvollständig
+Pouet sent an empty list
+Pouet hat eine leere Liste geschickt
+No Amiga productions with that name
+Keine Amiga-Produktionen mit diesem Namen
+Production not found on Pouet
+Produktion nicht auf Pouet gefunden
+The link opens a web page, not a file
+Der Link öffnet eine Webseite, keine Datei
+Sound in emulation
+Ton in Emulation
+The new sound output will be used in the next demo
+Die neue Tonausgabe gilt ab der nächsten Demo
+Emulated demos will sound through AHI
+Emulierte Demos laufen über AHI
+Emulated demos will sound through Paula
+Emulierte Demos laufen über Paula
+AHI could not be used: this demo sounds through Paula
+AHI nicht nutzbar: diese Demo läuft über Paula
+AHI is not installed on this Amiga.\nIt is only needed to play the demos through a sound card or another AHI output.\n\nDownload it from Aminet (about 800 KB) and install it now?
+AHI ist auf diesem Amiga nicht installiert.\nEs wird nur für die Tonausgabe über eine Soundkarte oder einen anderen AHI-Ausgang gebraucht.\n\nJetzt aus dem Aminet laden (etwa 800 KB) und installieren?
+Downloading AHI...
+AHI wird geladen...
+From now on DemoScout writes down how each demo you watch in Emulation runs.\n\nPlay the demo that fails, stop it, and send the file with its name,\nfrom the Logs drawer of DemoScout, to amigatronics@amigatronics.com\n\nNothing personal is written, and nothing is sent by itself.\nWhen you finish you can turn it off here, in Preferences.
+Ab jetzt notiert DemoScout, wie jede Demo in der Emulation läuft.\n\nStarte die Demo, die Probleme macht, stoppe sie und schicke die Datei mit ihrem Namen\naus der Schublade Logs von DemoScout an amigatronics@amigatronics.com\n\nEs wird nichts Persönliches notiert und nichts von selbst verschickt.\nDanach kannst du es hier in den Einstellungen wieder ausschalten.
+AHI is installed: the emulated demos will sound through it
+AHI ist installiert: emulierte Demos laufen jetzt darüber
+LOADING AHI
+LADE AHI
+INSTALLING AHI
+INSTALLIERE AHI
+The AHI package is not the expected one: nothing was changed
+Unerwartetes AHI-Paket: nichts wurde geändert
+There is no Kickstart 1.3 in the ROMs drawer of DemoScout.\nWithout it, this Amiga 500 demo will be emulated on an Amiga 1200,\nwhich is quite a lot slower and may look wrong.\n\nCopy the file there with any name when you can. Watch the demo anyway?
+In der Schublade ROMs von DemoScout fehlt ein Kickstart 1.3.\nOhne es wird diese Amiga-500-Demo auf einem Amiga 1200 emuliert,\nwas deutlich langsamer ist und falsch aussehen kann.\n\nKopiere die Datei bei Gelegenheit dorthin, der Name ist egal. Demo trotzdem ansehen?
+. It would run faster with a Kickstart 1.3 in the ROMs drawer
+. Mit Kickstart 1.3 in der Schublade ROMs liefe sie schneller

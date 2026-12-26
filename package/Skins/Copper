@@ -1,0 +1,24 @@
+# DemoScout skin: Copper
+# Copy this file with another name and change the colours (RRGGBB).
+Background = 0B0D16
+Panel = 141826
+Raised = 1D2338
+Line = 2A3350
+Text = EDF0FA
+Dim = 8E97B5
+Accent = 27D3EA
+Pink = FF3C8E
+Orange = FF9D3B
+Green = 43E08A
+Gold = FFC53D
+Blue = 9AA4FF
+Yellow = FFD23E
+Purple = B58CFF
+LcdBack = 07140D
+LcdOff = 0E2417
+LcdOn = 5CF598
+Edge = 46558C
+Header = 10132A
+Bar1 = FF3C8E
+Bar2 = 27D3EA
+Bar3 = FF9D3B

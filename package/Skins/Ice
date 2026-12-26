@@ -1,0 +1,24 @@
+# DemoScout skin: Ice
+# Copy this file with another name and change the colours (RRGGBB).
+Background = E9EDF2
+Panel = F6F8FA
+Raised = E4E9EF
+Line = CBD3DD
+Text = 1E2733
+Dim = 66738A
+Accent = 1384A8
+Pink = C03868
+Orange = B86420
+Green = 1F8A56
+Gold = B98A10
+Blue = 4A58B8
+Yellow = 9A7A10
+Purple = 7A50B8
+LcdBack = DCE6E2
+LcdOff = CBD8D2
+LcdOn = 17614A
+Edge = B4BECA
+Header = DDE4EC
+Bar1 = E58AAE
+Bar2 = 58B4CE
+Bar3 = E8B27C

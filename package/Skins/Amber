@@ -1,0 +1,24 @@
+# DemoScout skin: Amber
+# Copy this file with another name and change the colours (RRGGBB).
+Background = 12100D
+Panel = 191611
+Raised = 221D16
+Line = 352D21
+Text = EFE6D6
+Dim = 9C8E78
+Accent = F0A848
+Pink = E0704C
+Orange = E88C3C
+Green = B8C060
+Gold = F2C45A
+Blue = B0A890
+Yellow = E8C870
+Purple = D09070
+LcdBack = 140E05
+LcdOff = 2A1C09
+LcdOn = FFB03C
+Edge = 453A2A
+Header = 221A10
+Bar1 = E0704C
+Bar2 = F0A848
+Bar3 = F2D27A

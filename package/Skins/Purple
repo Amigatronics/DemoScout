@@ -1,0 +1,24 @@
+# DemoScout skin: Purple
+# Copy this file with another name and change the colours (RRGGBB).
+Background = 120E18
+Panel = 19141F
+Raised = 231C2C
+Line = 362C42
+Text = E8E0F0
+Dim = 8F839E
+Accent = B48CF0
+Pink = E8649C
+Orange = E09A6C
+Green = 70CC98
+Gold = E8C468
+Blue = 98A4EC
+Yellow = DCC870
+Purple = C89CF4
+LcdBack = 0E0A14
+LcdOff = 1E1630
+LcdOn = C09CFF
+Edge = 463A56
+Header = 1E1630
+Bar1 = E8649C
+Bar2 = B48CF0
+Bar3 = 6CA8F0

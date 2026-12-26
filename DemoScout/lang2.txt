@@ -1,0 +1,235 @@
+Noves|Novas|Berriak|Nowe
+Cerca|Buscar|Bilatu|Szukaj
+Desades|Gardadas|Gordeta|Zapisane
+Aturant...|Parando...|Gelditzen...|Zatrzymywanie...
+Llista|Lista|Zerrenda|Lista
+Totes|Todas|Denak|Wszy.
+Auto|Auto|Auto|Auto
+Natiu|Nativo|Natiboa|Natywny
+Emulació|Emulación|Emulazioa|Emulacja
+Tipus|Tipos|Motak|Typy
+Demos|Demos|Demoak|Dema
+Intros|Intros|Introak|Intra
+Altres|Outras|Beste|Inne
+Baixa|Descargar|Jaitsi|Pobierz
+Baixada|Descargada|Jaitsita|Pobrane
+Cancel·la|Cancelar|Utzi|Anuluj
+Obre calaix|Abrir caixón|Karpeta|Otwórz
+Totes|Ver todas|Denak|Wszystkie
+Atura|Parar|Gelditu|Stop
+Barreja|Mesturar|Nahasi|Losowo
+Sense límit|Sen límite|Mugarik ez|Bez limitu
+Recents|Recentes|Azkenak|Ostatnie
+Any|Ano|Urtea|Rok
+Ordre: |Orde: |Ordena: |Kolejność: 
+Buida|Baleirar|Hustu|Wyczyść
+Afegeix|Engadir|Gehitu|Dodaj
+Desa|Gardar|Gorde|Zapisz
+Obre|Abrir|Ireki|Otwórz
+D'acord|Vale|Ados|OK
+Esborrar?|Borrar?|Ezabatu?|Usunąć?
+Nom: |Nome: |Izena: |Nazwa: 
+Sense desar|Sen gardar|Gorde gabe|Niezapisana
+Cerca una demo...|Busca unha demo...|Bilatu demo bat...|Szukaj dema...
+Tria una demo de la llista|Escolle unha demo da lista|Aukeratu demo bat|Wybierz demo z listy
+Sense imatge|Sen imaxe|Irudirik ez|Brak obrazu
+Carregant...|Cargando...|Kargatzen...|Ładowanie...
+de |de |egilea: |autor: 
+ de | de | - | - 
+ DE | DE | - | - 
+ a favor   | a favor   | alde   | za   
+ regular   | regular   | erdipurdi   | tak sobie   
+ en contra| en contra| kontra| przeciw
+Pouet no té crèdits d'aquesta producció|Pouet non ten créditos desta produción|Pouet-ek ez du krediturik ekoizpen honetarako|Brak autorów tej produkcji na Pouet
+Encara no hi ha llistes desades|Aínda non hai listas gardadas|Ez dago gordetako zerrendarik|Brak zapisanych list
+Preguntant a Pouet...|Preguntando a Pouet...|Pouet-i galdetzen...|Pytam Pouet...
+Res amb aquest filtre|Nada con este filtro|Ezer ez iragazki honekin|Nic z tym filtrem
+Prem + en una demo per afegir-la|Preme + nunha demo para engadila|Sakatu + demo bat gehitzeko|Kliknij + przy demie, aby je dodać
+Prem una estrella per desar-la aquí|Preme unha estrela para gardala aquí|Sakatu izarra hemen gordetzeko|Kliknij gwiazdkę, aby zapisać tu demo
+Encara no has baixat res|Aínda non descargaches nada|Oraindik ez duzu ezer jaitsi|Nic jeszcze nie pobrano
+Escriu un nom i prem Retorn|Escribe un nome e preme Intro|Idatzi izena eta sakatu Return|Wpisz nazwę i naciśnij Return
+Sense connexió|Sen conexión|Konexiorik ez|Brak połączenia
+Aquí no hi ha res|Aquí non hai nada|Hemen ez dago ezer|Nic tu nie ma
+EN MARXA: |EN MARCHA: |MARTXAN: |TERAZ: 
+VEIENT: |VENDO: |IKUSTEN: |GRAM: 
+DESCOMPRIMINT |DESCOMPRIMINDO |DESKONPRIMATZEN |ROZPAKOWUJĘ 
+CARREGANT |CARGANDO |KARGATZEN |POBIERAM 
+SEGÜENT EN |SEGUINTE EN |HURRENGOA: |NASTĘPNE ZA 
+A PUNT: |LISTA: |PREST: |GOTOWE: 
+A PUNT (NATIU): |LISTA (NATIVO): |PREST (NATIBOA): |GOTOWE (NATYWNIE): 
+DEMOSCOUT - TRIA UNA DEMO|DEMOSCOUT - ESCOLLE UNHA DEMO|DEMOSCOUT - AUKERATU DEMO BAT|DEMOSCOUT - WYBIERZ DEMO
+Acabades de sortir per a Amiga:   |Recén saídas en Amiga:   |Amigarako berriak:   |Nowości na Amigę:   
+Et donem la benvinguda a DemoScout|Dámosche a benvida a DemoScout|Ongi etorri DemoScout-era|Witamy w DemoScout
+Baixant...|Descargando...|Jaisten...|Pobieranie...
+Cercant...|Buscando...|Bilatzen...|Szukam...
+Buscant les últimes demos d'Amiga...|Buscando as últimas demos de Amiga...|Amigako azken demoak bilatzen...|Pobieram najnowsze dema na Amigę...
+Cancel·lant...|Cancelando...|Bertan behera uzten...|Anuluję...
+ produccions recents d'Amiga a Pouet| producións recentes de Amiga en Pouet| Amigako azken ekoizpen Pouet-en| najnowszych produkcji na Amigę z Pouet
+ produccions d'Amiga trobades| producións de Amiga atopadas| Amigako ekoizpen aurkituta| znalezionych produkcji na Amigę
+Desada a |Gardada en |Hemen gordeta: |Zapisano w 
+Executant |Executando |Abiarazten: |Uruchamiam 
+La demo ha acabat|A demo rematou|Demoa amaitu da|Demo się skończyło
+Ja hi ha una demo en marxa|Xa hai unha demo en marcha|Badago demo bat martxan|Jakieś demo już działa
+Encara hi ha una demo en marxa: acaba-la abans de tancar DemoScout|Aínda hai unha demo en marcha: remátaa antes de pechar DemoScout|Demo bat martxan dago oraindik: amaitu DemoScout itxi aurretik|Demo wciąż działa: zakończ je przed zamknięciem DemoScout
+Acaba abans la demo que hi ha en pantalla|Remata antes a demo que está en pantalla|Amaitu lehenbizi pantailako demoa|Najpierw zakończ demo na ekranie
+No s'ha pogut engegar la demo|Non se puido arrancar a demo|Ezin izan da demoa abiarazi|Nie udało się uruchomić dema
+La demo ja no és al seu lloc|A demo xa non está no seu sitio|Demoa ez dago jada bere lekuan|Tego dema już tu nie ma
+El calaix ja no és al seu lloc|O caixón xa non está no seu sitio|Karpeta ez dago jada bere lekuan|Tego katalogu już tu nie ma
+Aquesta producció no té enllaç de baixada|Esta produción non ten ligazón de descarga|Ekoizpen honek ez du jaisteko estekarik|Ta produkcja nie ma linku do pobrania
+Afegida a la llista|Engadida á lista|Zerrendara gehituta|Dodano do listy
+Totes afegides a la llista|Todas engadidas á lista|Denak zerrendara gehituta|Dodano wszystkie do listy
+: fora de la llista|: fóra da lista|: zerrendatik kanpo|: usunięto z listy
+: a les teves favorites|: nas túas favoritas|: zure gogokoetan|: w ulubionych
+: fora de les teves favorites|: fóra das túas favoritas|: gogokoetatik kanpo|: usunięto z ulubionych
+Llista en marxa|Lista en marcha|Zerrenda martxan|Lista uruchomiona
+Llista aturada|Lista parada|Zerrenda geldituta|Lista zatrzymana
+Llista aturada. La demo en pantalla s'ha d'acabar a mà|Lista parada. A demo en pantalla hai que rematala a man|Zerrenda geldituta. Pantailako demoa eskuz amaitu behar da|Lista zatrzymana. Demo na ekranie trzeba zakończyć ręcznie
+Llista buida|Lista baleira|Zerrenda hutsik|Lista wyczyszczona
+Llista esborrada|Lista borrada|Zerrenda ezabatuta|Lista usunięta
+Llista desada: |Lista gardada: |Zerrenda gordeta: |Zapisano listę: 
+Llista oberta: |Lista aberta: |Zerrenda irekita: |Otwarto listę: 
+No s'ha pogut desar la llista|Non se puido gardar a lista|Ezin izan da zerrenda gorde|Nie udało się zapisać listy
+Escriu un nom per a la llista i prem Retorn|Escribe un nome para a lista e preme Intro|Idatzi zerrendaren izena eta sakatu Return|Wpisz nazwę listy i naciśnij Return
+Aquest nom ja existeix. Prem Retorn un altre cop per substituir-la|Ese nome xa existe. Preme Intro outra vez para substituíla|Izen hori badago. Sakatu Return berriro ordezteko|Ta nazwa już istnieje. Naciśnij Return ponownie, aby zastąpić
+La llista actual no està desada. Prem un altre cop per obrir aquesta igualment|A lista actual non está gardada. Preme outra vez para abrir esta igualmente|Uneko zerrenda ez dago gordeta. Sakatu berriro hau irekitzeko|Obecna lista nie jest zapisana. Kliknij ponownie, aby otworzyć tę
+Atura abans la llista|Para antes a lista|Gelditu lehenbizi zerrenda|Najpierw zatrzymaj listę
+S'ha acabat el temps: demo següent|Acabouse o tempo: seguinte demo|Denbora amaitu da: hurrengo demoa|Koniec czasu: następne demo
+Llista aturada: cap de les seves demos es pot executar aquí|Lista parada: ningunha das súas demos se pode executar aquí|Zerrenda geldituta: demo bakar bat ere ezin da hemen abiarazi|Lista zatrzymana: żadnego dema nie da się tu uruchomić
+Saltada: aquesta demo no es pot executar aquí|Saltada: esta demo non se pode executar aquí|Saltatuta: demo hau ezin da hemen abiarazi|Pominięto: tego dema nie da się tu uruchomić
+Saltada: ja no és a les llistes|Saltada: xa non está nas listas|Saltatuta: ez dago jada zerrendetan|Pominięto: nie ma go już na listach
+Saltada: no té enllaç de baixada|Saltada: non ten ligazón de descarga|Saltatuta: ez du jaisteko estekarik|Pominięto: brak linku do pobrania
+Saltada: no hi ha connexió|Saltada: non hai conexión|Saltatuta: ez dago konexiorik|Pominięto: brak połączenia
+Ordre aleatori activat|Orde aleatoria activada|Ausazko ordena aktibatuta|Losowa kolejność włączona
+Ordre aleatori desactivat|Orde aleatoria desactivada|Ausazko ordena desaktibatuta|Losowa kolejność wyłączona
+Sense scanlines|Sen scanlines|Scanline gabe|Bez scanlines
+Scanlines: suaus|Scanlines: suaves|Scanlineak: leunak|Scanlines: słabe
+Scanlines: fortes|Scanlines: fortes|Scanlineak: indartsuak|Scanlines: mocne
+Llista: sense límit de temps|Lista: sen límite de tempo|Zerrenda: denbora-mugarik gabe|Lista: bez limitu czasu
+Llista: límit de temps per a les demos emulades|Lista: límite de tempo para as demos emuladas|Zerrenda: emulatutako demoen denbora-muga|Lista: limit czasu dla emulowanych dem
+Auto: demos antigues i discos d'arrencada a l'emulador, la resta en natiu|Auto: demos antigas e discos de arranque no emulador, o resto en nativo|Auto: demo zaharrak eta abio-diskoak emuladorean, gainerakoak natiboan|Auto: stare dema i dyski startowe w emulatorze, reszta natywnie
+Natiu: les demos prenen tot l'Amiga|Nativo: as demos toman todo o Amiga|Natiboa: demoek Amiga osoa hartzen dute|Natywny: dema przejmują całą Amigę
+Emulació: les demos es veuen aquí, dins del reproductor|Emulación: as demos vense aquí, dentro do reprodutor|Emulazioa: demoak hemen ikusten dira, erreproduzigailuan|Emulacja: dema działają tutaj, w odtwarzaczu
+Clic a la imatge: botó esquerre. Esc: atura, N: següent, F: pantalla completa|Clic na imaxe: botón esquerdo. Esc: parar, N: seguinte, F: pantalla completa|Klik irudian: ezker botoia. Esc: gelditu, N: hurrengoa, F: pantaila osoa|Klik w obraz: lewy przycisk. Esc: stop, N: następne, F: pełny ekran
+Aquesta demo demana un processador més ràpid: si falla aquí, prova en Natiu|Esta demo pide un procesador máis rápido: se falla aquí, proba en Nativo|Demo honek prozesadore azkarragoa behar du: huts egiten badu, probatu Natiboan|To demo wymaga szybszego procesora: jeśli zawiedzie, użyj trybu Natywnego
+Aquesta demo necessita XPK, i no està instal·lat en aquest Amiga|Esta demo precisa XPK, e non está instalado neste Amiga|Demo honek XPK behar du, eta ez dago Amiga honetan instalatuta|To demo wymaga XPK, którego brakuje na tej Amidze
+Registre d'errors|Rexistro de fallos|Arazoen erregistroa|Dziennik błędów
+Sí|Si|Bai|Tak
+XPK, per a demos antigues|XPK, para demos antigas|XPK, demo zaharretarako|XPK, dla starych dem
+Instal·lat|Instalado|Instalatuta|Zainstalowane
+Instal·lar|Instalar|Instalatu|Zainstaluj
+XPK ja està instal·lat|XPK xa está instalado|XPK instalatuta dago|XPK jest już zainstalowane
+XPK ja està instal·lat|XPK xa está instalado|XPK instalatu da|XPK zostało zainstalowane
+Baixant XPK...|Descargando XPK...|XPK jaisten...|Pobieranie XPK...
+BAIXANT XPK|BAIXANDO XPK|XPK JAISTEN|POBIERANIE XPK
+INSTAL·LANT XPK|INSTALANDO XPK|XPK INSTALATZEN|INSTALUJE XPK
+El paquet d'XPK no és l'esperat: no s'ha canviat res|O paquete de XPK non é o esperado: non se cambiou nada|XPK paketea ez da espero zena: ez da ezer aldatu|Nieoczekiwany pakiet XPK: nic nie zmieniono
+XPK són unes biblioteques gratuïtes que algunes demos antigues fan servir per descomprimir els fitxers.\\n\\nEl baixo d'Aminet (uns 220 KB) i l'instal·lo ara?|XPK son unhas librarías gratuítas que algunhas demos antigas usan para descomprimir os ficheiros.\\n\\nDescárgoo de Aminet (uns 220 KB) e instáloo agora?|XPK doako liburutegi batzuk dira; demo zahar batzuek fitxategiak deskonprimitzeko erabiltzen dituzte.\\n\\nAminet-etik jaitsi (220 KB inguru) eta orain instalatu?|XPK to darmowe biblioteki, których niektóre stare dema używają do rozpakowania plików.\\n\\nPobrać z Aminetu (około 220 KB) i zainstalować teraz?
+Aquesta demo necessita XPK, unes biblioteques gratuïtes per descomprimir els fitxers,\\ni no està instal·lat en aquest Amiga.\\n\\nEl baixo d'Aminet (uns 220 KB) i l'instal·lo ara?|Esta demo precisa XPK, unhas librarías gratuítas para descomprimir os seus ficheiros,\\ne non está instalado neste Amiga.\\n\\nDescárgoo de Aminet (uns 220 KB) e instáloo agora?|Demo honek XPK behar du, fitxategiak deskonprimitzeko doako liburutegiak,\\neta ez dago Amiga honetan instalatuta.\\n\\nAminet-etik jaitsi (220 KB inguru) eta orain instalatu?|To demo wymaga XPK, darmowych bibliotek do rozpakowania plików,\\nktórych brakuje na tej Amidze.\\n\\nPobrać z Aminetu (około 220 KB) i zainstalować teraz?
+L'emulador no ha pogut engegar aquesta demo|O emulador non puido arrancar esta demo|Emuladoreak ezin izan du demo hau abiarazi|Emulator nie mógł uruchomić tego dema
+Aquesta demo no cap al disc de l'emulador: prova-la en mode Natiu|Esta demo non cabe no disco do emulador: próbaa en modo Nativo|Demo hau ez da emuladorearen diskoan sartzen: probatu modu natiboan|To demo nie mieści się na dysku emulatora: spróbuj trybu natywnego
+La ruta d'aquesta demo és massa llarga|A ruta desta demo é demasiado longa|Demo honen bidea luzeegia da|Ścieżka tego dema jest za długa
+No hi ha prou memòria per a l'emulador|Non hai memoria suficiente para o emulador|Ez dago memoria nahikorik emuladorearentzat|Za mało pamięci dla emulatora
+Falta DemoUAE, l'emulador, al calaix de DemoScout|Falta DemoUAE, o emulador, no caixón de DemoScout|DemoUAE emuladorea falta da DemoScout-en karpetan|Brak DemoUAE, emulatora, w katalogu DemoScout
+Obrint en.amigatronics.com al teu navegador|Abrindo en.amigatronics.com no teu navegador|en.amigatronics.com zure nabigatzailean irekitzen|Otwieram en.amigatronics.com w przeglądarce
+El nostre web: https://en.amigatronics.com  (falta openurl.library o un navegador)|A nosa web: https://en.amigatronics.com  (falta openurl.library ou un navegador)|Gure webgunea: https://en.amigatronics.com  (openurl.library edo nabigatzailea falta da)|Nasza strona: https://en.amigatronics.com  (brak openurl.library lub przeglądarki)
+Preferències|Preferencias|Hobespenak|Preferencje
+Idioma|Idioma|Hizkuntza|Język
+Veure les demos en|Ver as demos en|Ikusi demoak|Uruchamiaj dema
+Temps per demo a les llistes|Tempo por demo nas listas|Demo bakoitzaren denbora|Czas na demo na listach
+Demos emulades|Demos emuladas|Emulatutako demoak|Emulowane dema
+A la finestra|Na xanela|Leihoan|W oknie
+Pantalla completa|Pantalla completa|Pantaila osoa|Pełny ekran
+Emulació: pantalla completa. Esc o F torna a la finestra|Emulación: pantalla completa. Esc ou F volve á xanela|Emulazioa: pantaila osoa. Esc edo F leihora itzultzeko|Emulacja: pełny ekran. Esc lub F wraca do okna
+No s'ha pogut obrir la pantalla completa|Non se puido abrir a pantalla completa|Ezin izan da pantaila osoa ireki|Nie udało się otworzyć pełnego ekranu
+Scanlines|Scanlines|Scanlineak|Scanlines
+Skin|Skin|Azala|Skórka
+Normal|Normal|Arrunta|Domyślna
+No|Non|Ez|Nie
+Suaus|Suaves|Leunak|Słabe
+Fortes|Fortes|Indartsuak|Mocne
+Visita el nostre web|Visita a nosa web|Bisitatu gure webgunea|Odwiedź naszą stronę
+La demoscene al teu Amiga, a un clic.\\nCerca, baixa i mira demos sense sortir del Workbench.|A demoscene no teu Amiga, a un clic.\\nBusca, descarga e mira demos sen saír do Workbench.|Demoscene-a zure Amigan, klik bakarrean.\\nBilatu, jaitsi eta ikusi demoak Workbench-etik irten gabe.|Demoscena na twojej Amidze, o jedno kliknięcie.\\nSzukaj, pobieraj i oglądaj dema bez wychodzenia z Workbencha.
+Demos, imatges i crèdits: pouet.net i scene.org\\nEmulador basat en E-UAE, de Bernd Schmidt, Richard Drummond i altres\\nProgramari lliure, llicència GNU GPL|Demos, imaxes e créditos: pouet.net e scene.org\\nEmulador baseado en E-UAE, de Bernd Schmidt, Richard Drummond e outros\\nSoftware libre, licenza GNU GPL|Demoak, irudiak eta kredituak: pouet.net eta scene.org\\nEmuladorea E-UAEn oinarritua: Bernd Schmidt, Richard Drummond eta beste\\nSoftware librea, GNU GPL lizentzia|Dema, obrazy i autorzy: pouet.net i scene.org\\nEmulator oparty na E-UAE: Bernd Schmidt, Richard Drummond i inni\\nWolne oprogramowanie, licencja GNU GPL
+Aquesta demo necessita WarpOS i no està instal·lat en aquest Amiga.\\nLa targeta PowerPC sí que hi és: instal·la WarpUP i torna-ho a provar.|Esta demo necesita WarpOS e non está instalado neste Amiga.\\nA tarxeta PowerPC si que está: instala WarpUP e proba outra vez.|Demo honek WarpOS behar du, eta ez dago Amiga honetan instalatuta.\\nPowerPC txartela badago: instalatu WarpUP eta saiatu berriro.|To demo wymaga WarpOS, a nie jest on zainstalowany na tej Amidze.\\nKarta PowerPC jest: zainstaluj WarpUP i spróbuj ponownie.
+Aquesta demo és per a PowerPC (WarpOS) i aquest Amiga no té PowerPC amb WarpOS.\\nPiStorm encara no emula PowerPC. WinUAE sí, amb una targeta PowerPC configurada.|Esta demo é para PowerPC (WarpOS) e este Amiga non ten PowerPC con WarpOS.\\nPiStorm aínda non emula PowerPC. WinUAE si, cunha tarxeta PowerPC configurada.|Demo hau PowerPC-rako da (WarpOS), eta Amiga honek ez du WarpOS duen PowerPC-rik.\\nPiStorm-ek ez du oraindik PowerPC emulatzen. WinUAEk bai, PowerPC txartel batekin.|To demo jest dla PowerPC (WarpOS), a ta Amiga nie ma PowerPC z WarpOS.\\nPiStorm nie emuluje jeszcze PowerPC. WinUAE potrafi, z kartą PowerPC.
+És un programa PowerPC per a PowerUP, MorphOS o AmigaOS 4.\\nNo pot funcionar en aquest sistema.|É un programa PowerPC para PowerUP, MorphOS ou AmigaOS 4.\\nNon pode funcionar neste sistema.|PowerUP, MorphOS edo AmigaOS 4rako PowerPC programa da.\\nEzin du sistema honetan funtzionatu.|To program PowerPC dla PowerUP, MorphOS lub AmigaOS 4.\\nNie zadziała w tym systemie.
+Aquest disc es gravarà al disquet de DF0:, que s'esborrarà,\\ni després l'Amiga es reiniciarà. Perdràs el que no hagis desat.\\n\\nPosa un disquet de 880 KB sense protecció contra escriptura.\\nPer tornar, treu el disquet i reinicia.\\n\\nAmb un Gotek, tria una imatge que es pugui escriure o desa l'ADF per al seu USB.|Este disco gravarase no disquete de DF0:, que se borrará,\\ne despois o Amiga reiniciarase. Perderás o que non gardases.\\n\\nPon un disquete de 880 KB sen protección contra escritura.\\nPara volver, saca o disquete e reinicia.\\n\\nCun Gotek, escolle unha imaxe que se poida escribir ou garda o ADF para o seu USB.|Disko hau DF0:ko disketean grabatuko da, eta disketea ezabatuko da.\\nGero Amiga berrabiaraziko da. Gorde gabeko lana galduko da.\\n\\nSartu 880 KB-ko diskete bat, idazketa-babesik gabe.\\nItzultzeko, atera disketea eta berrabiarazi.\\n\\nGotek batekin, aukeratu idatz daitekeen irudi bat edo gorde ADFa haren USBrako.|Ten dysk zostanie nagrany na dyskietkę w DF0:, która zostanie skasowana,\\na potem Amiga uruchomi się ponownie. Niezapisana praca przepadnie.\\n\\nWłóż dyskietkę 880 KB bez ochrony zapisu.\\nAby wrócić, wyjmij dyskietkę i uruchom ponownie.\\n\\nZ Gotekiem wybierz obraz z możliwością zapisu albo zapisz ADF na jego pendrive.
+Desa l'ADF|Gardar ADF|Gorde ADFa|Zapisz ADF
+S'està desant l'ADF...|Gardando o ADF...|ADFa gordetzen...|Zapisywanie ADF...
+L'ADF és al calaix de la demo|O ADF está no caixón da demo|ADFa demoaren tiraderan dago|ADF jest w szufladzie dema
+No s'ha pogut desar l'ADF: el disc és ple?|Non se puido gardar o ADF: está cheo o disco?|Ezin izan da ADFa gorde: diskoa beteta al dago?|Nie udało się zapisać ADF: czy dysk jest pełny?
+No s'ha pogut llegir el disc d'aquesta demo|Non se puido ler o disco desta demo|Ezin izan da demo honen diskoa irakurri|Nie udało się odczytać dysku tego dema
+Aquest disc té un format especial: només es pot veure en Emulació|Este disco ten un formato especial: só se pode ver en Emulación|Disko honek formatu berezia du: Emulazioan bakarrik ikus daiteke|Ten dysk ma specjalny format: działa tylko w emulacji
+Aquest Amiga no té disquetera DF0:|Este Amiga non ten disqueteira DF0:|Amiga honek ez du DF0: diskete-unitaterik|Ta Amiga nie ma stacji DF0:
+No hi ha cap disquet a DF0:\\nPosa'n un i torna-ho a provar.|Non hai disquete en DF0:\\nPon un e proba outra vez.|Ez dago disketerik DF0:an\\nSartu bat eta saiatu berriro.|Brak dyskietki w DF0:\\nWłóż ją i spróbuj ponownie.
+El disquet de DF0: està protegit contra escriptura.\\nTanca la pestanya i torna-ho a provar.|O disquete de DF0: está protexido contra escritura.\\nPecha a pestana e proba outra vez.|DF0:ko disketea idazketaren aurka babestuta dago.\\nItxi fitxa eta saiatu berriro.|Dyskietka w DF0: jest zabezpieczona przed zapisem.\\nZamknij suwak i spróbuj ponownie.
+El disquet de DF0: és d'alta densitat.\\nFes-ne servir un de normal, de 880 KB.|O disquete de DF0: é de alta densidade.\\nUsa un normal, de 880 KB.|DF0:ko disketea dentsitate handikoa da.\\nErabili arrunt bat, 880 KB-koa.|Dyskietka w DF0: ma wysoką gęstość.\\nUżyj zwykłej, 880 KB.
+Cancel·lat: el disquet ha quedat a mitges|Cancelado: o disquete quedou a medias|Utzita: disketea erdizka geratu da|Anulowano: dyskietka nagrana częściowo
+No s'ha pogut gravar el disquet: sembla malmès.\\nProva amb un altre.|Non se puido gravar o disquete: parece danado.\\nProba con outro.|Ezin izan da disketea grabatu: hondatuta dirudi.\\nSaiatu beste batekin.|Nie udało się nagrać dyskietki: wygląda na uszkodzoną.\\nSpróbuj innej.
+S'està gravant el disquet: no el treguis|Gravando o disquete: non o saques|Disketea grabatzen: ez atera|Nagrywanie dyskietki: nie wyjmuj jej
+GRAVANT DISQUET|GRAVANDO DISQUETE|DISKETEA GRABATZEN|NAGRYWANIE DYSKIETKI
+No hi ha cap Kickstart 3.x al calaix ROMs|Non hai un Kickstart 3.x no caixón ROMs|Ez dago Kickstart 3.x-rik ROMs tiraderan|Brak Kickstartu 3.x w szufladzie ROMs
+No hi ha cap Kickstart 1.3 al calaix ROMs|Non hai un Kickstart 1.3 no caixón ROMs|Ez dago Kickstart 1.3-rik ROMs tiraderan|Brak Kickstartu 1.3 w szufladzie ROMs
+Aquesta demo s'emularà en un Amiga 1200 (AGA)|Esta demo emularase nun Amiga 1200 (AGA)|Demo hau Amiga 1200 batean emulatuko da (AGA)|To demo będzie emulowane na Amidze 1200 (AGA)
+Aquesta demo s'emularà en un Amiga 500 (OCS)|Esta demo emularase nun Amiga 500 (OCS)|Demo hau Amiga 500 batean emulatuko da (OCS)|To demo będzie emulowane na Amidze 500 (OCS)
+Aquest disc necessita l'emulador, i no hi ha Kickstart per a ell.\\nPosa un fitxer Kickstart 1.3 o 3.1 al calaix ROMs de DemoScout.|Este disco necesita o emulador, e non hai Kickstart para el.\\nPon un ficheiro Kickstart 1.3 ou 3.1 no caixón ROMs de DemoScout.|Disko honek emuladorea behar du, eta ez dago Kickstart-ik.\\nJarri Kickstart 1.3 edo 3.1 fitxategi bat DemoScout-en ROMs karpetan.|Ten dysk wymaga emulatora, a brak dla niego Kickstartu.\\nUmieść plik Kickstart 1.3 lub 3.1 w katalogu ROMs programu DemoScout.
+En aquesta baixada no hi ha cap programa d'Amiga.\\nObre el seu calaix per veure què porta.|Nesta descarga non hai ningún programa de Amiga.\\nAbre o seu caixón para ver que trae.|Jaitsiera honetan ez dago Amigako programarik.\\nIreki bere karpeta zer dakarren ikusteko.|W tym pliku nie ma programu na Amigę.\\nOtwórz jego katalog, aby zobaczyć zawartość.
+Hi ha una targeta PowerPC, però WarpOS encara no està instal·lat.\\nInstal·la WarpUP per veure les demos de PowerPC.|Hai unha tarxeta PowerPC, pero WarpOS aínda non está instalado.\\nInstala WarpUP para ver as demos de PowerPC.|PowerPC txartela badago, baina WarpOS ez dago oraindik instalatuta.\\nInstalatu WarpUP PowerPC demoak ikusteko.|Znaleziono kartę PowerPC, ale WarpOS nie jest zainstalowany.\\nZainstaluj WarpUP, aby uruchamiać dema PowerPC.
+No hi ha PowerPC en aquest Amiga.\\nPiStorm encara no l'emula, així que les demos PowerPC de debò no funcionaran.\\nPots veure-les a la llista, i les de 68k amb targeta gràfica sí que funcionen.|Non hai PowerPC neste Amiga.\\nPiStorm aínda non o emula, así que as demos PowerPC de verdade non funcionarán.\\nPodes velas na lista, e as de 68k con tarxeta gráfica si que funcionan.|Amiga honek ez du PowerPC-rik.\\nPiStorm-ek ez du oraindik emulatzen, beraz benetako PowerPC demoak ez dira ibiliko.\\nZerrendan ikus ditzakezu, eta 68k-koak txartel grafikoarekin badabiltza.|Ta Amiga nie ma PowerPC.\\nPiStorm jeszcze go nie emuluje, więc prawdziwe dema PowerPC tu nie zadziałają.\\nMożesz je przeglądać, a te dla 68k z kartą graficzną działają.
+Títol|Título|Izena|Tytuł
+Grup|Grupo|Taldea|Grupa
+Party|Party|Party|Party
+Cerca un grup...|Busca un grupo...|Bilatu talde bat...|Szukaj grupy...
+Cerca una party...|Busca unha party...|Bilatu party bat...|Szukaj party...
+Party i, si vols, l'any: Revision 2019|Party e, se queres, o ano: Revision 2019|Party eta, nahi baduzu, urtea: Revision 2019|Party i, jeśli chcesz, rok: Revision 2019
+Escriu el nom d'un grup i prem Retorn|Escribe o nome dun grupo e preme Intro|Idatzi talde baten izena eta sakatu Return|Wpisz nazwę grupy i naciśnij Return
+Anys|Anos|Urteak|Lata
+Des de|Desde|Noiztik|Od
+Fins a|Ata|Noiz arte|Do
+Tots|Todos|Edozein|Dowolny
+No hi ha produccions d'Amiga d'aquest grup|Non hai producións de Amiga dese grupo|Ez dago talde horren Amiga ekoizpenik|Brak produkcji na Amigę tej grupy
+No hi ha produccions d'Amiga en aquesta party|Non hai producións de Amiga nesa party|Ez dago Amiga ekoizpenik party horretan|Brak produkcji na Amigę na tym party
+No hi ha cap party amb aquest nom|Non hai ningunha party con ese nome|Ez dago izen horretako partyrik|Brak party o tej nazwie
+Actualitzacions|Actualizacións|Eguneraketak|Aktualizacje
+Cerca ara|Buscar agora|Bilatu orain|Sprawdź teraz
+Cercant...|Buscando...|Bilatzen...|Sprawdzanie...
+Al dia|Ao día|Eguneratuta|Aktualny
+Instal·la la |Instalar a |Instalatu |Instaluj 
+Instal·lant...|Instalando...|Instalatzen...|Instalowanie...
+Reinicia DemoScout|Reiniciar DemoScout|Berrabiarazi DemoScout|Uruchom ponownie
+ ja està disponible: la pots instal·lar a Preferències| xa está dispoñible: podes instalala en Preferencias| eskuragarri dago: Hobespenetan instala dezakezu| jest dostępny: zainstaluj go w Ustawieniach
+Encara no hi ha cap versió publicada|Aínda non hai ningunha versión publicada|Oraindik ez dago bertsiorik argitaratuta|Nie opublikowano jeszcze żadnej wersji
+DemoScout està al dia|DemoScout está ao día|DemoScout eguneratuta dago|DemoScout jest aktualny
+DemoScout actualitzat: reinicia'l per fer servir la nova versió|DemoScout actualizado: reinícialo para usar a nova versión|DemoScout eguneratu da: berrabiarazi bertsio berria erabiltzeko|DemoScout zaktualizowany: uruchom go ponownie
+L'actualització està malmesa: no s'ha canviat res|A actualización está danada: non se cambiou nada|Eguneraketa hondatuta dago: ez da ezer aldatu|Aktualizacja jest uszkodzona: nic nie zmieniono
+Obrint ko-fi.com/amigatronics al navegador. Gràcies!|Abrindo ko-fi.com/amigatronics no navegador. Grazas!|ko-fi.com/amigatronics irekitzen nabigatzailean. Eskerrik asko!|Otwieram ko-fi.com/amigatronics w przeglądarce. Dziękuję!
+Gràcies! https://ko-fi.com/amigatronics  (falta openurl.library o un navegador)|Grazas! https://ko-fi.com/amigatronics  (falta openurl.library ou un navegador)|Eskerrik asko! https://ko-fi.com/amigatronics  (openurl.library edo nabigatzailea falta da)|Dziękuję! https://ko-fi.com/amigatronics  (brak openurl.library lub przeglądarki)
+La demo ha acabat. Velocitat mitjana: |A demo rematou. Velocidade media: |Demoa amaitu da. Batez besteko abiadura: |Demo się skończyło. Średnia prędkość: 
+. Aniria més fluida amb una Pi 4 o CM4|. Iría máis fluída cunha Pi 4 ou CM4|. Arinago joango litzateke Pi 4 edo CM4 batekin|. Na Pi 4 lub CM4 działałoby płynniej
+Alguna cosa ha fallat|Algo fallou|Zerbaitek huts egin du|Coś poszło nie tak
+No hi ha xarxa TCP/IP (bsdsocket.library)|Non hai rede TCP/IP (bsdsocket.library)|Ez dago TCP/IP sarerik (bsdsocket.library)|Brak stosu TCP/IP (bsdsocket.library)
+AmiSSL 6 no està instal·lat|AmiSSL 6 non está instalado|AmiSSL 6 ez dago instalatuta|AmiSSL 6 nie jest zainstalowany
+Cal AmiSSL 6.1 o posterior|Fai falta AmiSSL 6.1 ou posterior|AmiSSL 6.1 edo berriagoa behar da|Potrzebny jest AmiSSL 6.1 lub nowszy
+Falta memòria|Falta memoria|Memoria falta da|Brak pamięci
+Cancel·lat|Cancelado|Bertan behera|Anulowano
+Connexió perduda|Conexión perdida|Konexioa galdu da|Utracono połączenie
+El servidor ha deixat de respondre|O servidor deixou de responder|Zerbitzariak ez du erantzuten|Serwer przestał odpowiadać
+Baixada incompleta|Descarga incompleta|Jaitsiera osatu gabe|Niepełne pobieranie
+Pouet ha enviat una llista buida|Pouet enviou unha lista baleira|Pouet-ek zerrenda hutsa bidali du|Pouet przysłał pustą listę
+No hi ha produccions d'Amiga amb aquest nom|Non hai producións de Amiga con ese nome|Ez dago izen horretako Amiga ekoizpenik|Brak produkcji na Amigę o tej nazwie
+Producció no trobada a Pouet|Produción non atopada en Pouet|Ekoizpena ez da Pouet-en aurkitu|Nie znaleziono produkcji na Pouet
+L'enllaç obre una pàgina web, no un fitxer|A ligazón abre unha páxina web, non un ficheiro|Estekak web orri bat irekitzen du, ez fitxategi bat|Link otwiera stronę WWW, a nie plik
+So en emulació|Son en emulación|Soinua emulazioan|Dźwięk w emulacji
+La nova sortida de so es farà servir a la pròxima demo|A nova saída de son usarase na próxima demo|Soinu-irteera berria hurrengo demoan erabiliko da|Nowe wyjście dźwięku zadziała od następnego dema
+Les demos emulades sonaran per AHI|As demos emuladas soarán por AHI|Emulatutako demoek AHI bidez joko dute|Emulowane dema zagrają przez AHI
+Les demos emulades sonaran per Paula|As demos emuladas soarán por Paula|Emulatutako demoek Paula bidez joko dute|Emulowane dema zagrają przez Paulę
+No s'ha pogut fer servir AHI: aquesta demo sona per Paula|Non se puido usar AHI: esta demo soa por Paula|Ezin izan da AHI erabili: demo honek Paula bidez jotzen du|Nie można użyć AHI: to demo gra przez Paulę
+AHI no està instal·lat en aquest Amiga.\\nNomés cal per sentir les demos per una targeta de so o una altra sortida d'AHI.\\n\\nEl baixo d'Aminet (uns 800 KB) i l'instal·lo ara?|AHI non está instalado neste Amiga.\\nSó fai falta para oír as demos por unha tarxeta de son ou outra saída de AHI.\\n\\nDescárgoo de Aminet (uns 800 KB) e instáloo agora?|AHI ez dago Amiga honetan instalatuta.\\nDemoak soinu-txartel batetik edo beste AHI irteera batetik entzuteko bakarrik behar da.\\n\\nAminet-etik jaitsi (800 KB inguru) eta orain instalatu?|AHI nie jest zainstalowane na tej Amidze.\\nPotrzebne jest tylko do odtwarzania dem przez kartę dźwiękową lub inne wyjście AHI.\\n\\nPobrać z Aminetu (około 800 KB) i zainstalować teraz?
+Baixant AHI...|Descargando AHI...|AHI jaisten...|Pobieranie AHI...
+A partir d'ara DemoScout apunta com va cada demo que miris en Emulació.\\n\\nPosa la demo que et falla, atura-la i envia el fitxer que porta el seu nom,\\nal calaix Logs de DemoScout, a amigatronics@amigatronics.com\\n\\nNo s'apunta res personal ni s'envia res tot sol.\\nQuan acabis pots desactivar-ho aquí mateix, a Preferències.|A partir de agora DemoScout apunta como vai cada demo que vexas en Emulación.\\n\\nPon a demo que che falla, párala e manda o ficheiro que leva o seu nome,\\nno caixón Logs de DemoScout, a amigatronics@amigatronics.com\\n\\nNon se apunta nada persoal nin se envía nada só.\\nCando remates podes desactivalo aquí mesmo, en Preferencias.|Hemendik aurrera DemoScout-ek emulazioan ikusten duzun demo bakoitza nola doan idatziko du.\\n\\nJarri huts egiten duen demoa, gelditu eta bidali bere izena duen fitxategia,\\nDemoScout-en Logs karpetan dagoena, amigatronics@amigatronics.com helbidera\\n\\nEz da ezer pertsonalik idazten, eta ezer ez da berez bidaltzen.\\nAmaitzean, hemen bertan desaktiba dezakezu, Hobespenetan.|Od teraz DemoScout zapisuje, jak działa każde demo oglądane w emulacji.\\n\\nUruchom demo, które sprawia kłopoty, zatrzymaj je i wyślij plik z jego nazwą\\nz katalogu Logs programu DemoScout na adres amigatronics@amigatronics.com\\n\\nNie zapisuje się nic osobistego i nic nie jest wysyłane samo.\\nPotem możesz to wyłączyć tutaj, w Preferencjach.
+AHI ja està instal·lat: les demos emulades hi sonaran|AHI xa está instalado: as demos emuladas soarán por el|AHI instalatuta dago: emulatutako demoek erabiliko dute|AHI zainstalowane: emulowane dema będą go używać
+BAIXANT AHI|BAIXANDO AHI|AHI JAISTEN|POBIERAM AHI
+INSTAL·LANT AHI|INSTALANDO AHI|AHI INSTALATZEN|INSTALUJE AHI
+El paquet d'AHI no és l'esperat: no s'ha canviat res|O paquete de AHI non é o esperado: non se cambiou nada|AHI paketea ez da espero zena: ez da ezer aldatu|Nieoczekiwany pakiet AHI: niczego nie zmieniono
+No hi ha cap Kickstart 1.3 al calaix ROMs de DemoScout.\\nSense ell, aquesta demo d'Amiga 500 s'emularà en un Amiga 1200,\\nque va força més lent i es pot veure malament.\\n\\nCopia-hi el fitxer, amb qualsevol nom, quan puguis. Veure la demo igualment?|Non hai un Kickstart 1.3 no caixón ROMs de DemoScout.\\nSen el, esta demo de Amiga 500 emularase nun Amiga 1200,\\nque vai bastante máis lento e pode verse mal.\\n\\nCopia alí o ficheiro, con calquera nome, cando poidas. Ver a demo igualmente?|Ez dago Kickstart 1.3rik DemoScout-en ROMs karpetan.\\nHura gabe, Amiga 500eko demo hau Amiga 1200 batean emulatuko da,\\naskoz motelagoa da eta gaizki ikus daiteke.\\n\\nKopiatu fitxategia hara, edozein izenekin, ahal duzunean. Demoa ikusi hala ere?|W katalogu ROMs programu DemoScout nie ma Kickstartu 1.3.\\nBez niego to demo z Amigi 500 będzie emulowane na Amidze 1200,\\nco jest dużo wolniejsze i może źle wyglądać.\\n\\nSkopiuj tam plik pod dowolną nazwą, gdy będziesz mógł. Obejrzeć demo mimo to?
+. Aniria més ràpida amb un Kickstart 1.3 al calaix ROMs|. Iría máis rápida cun Kickstart 1.3 no caixón ROMs|. Azkarrago joango litzateke Kickstart 1.3 batekin ROMs karpetan|. Z Kickstartem 1.3 w katalogu ROMs działałoby szybciej

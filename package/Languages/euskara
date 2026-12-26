@@ -1,0 +1,471 @@
+# Euskara
+Latest
+Berriak
+Search
+Bilatu
+Saved
+Gordeta
+Stopping...
+Gelditzen...
+Playlist
+Zerrenda
+All
+Denak
+Auto
+Auto
+Native
+Natiboa
+Emulation
+Emulazioa
+Types
+Motak
+Demos
+Demoak
+Intros
+Introak
+Others
+Beste
+Download
+Jaitsi
+Downloaded
+Jaitsita
+Cancel
+Utzi
+Open drawer
+Karpeta
+Play all
+Denak
+Stop
+Gelditu
+Shuffle
+Nahasi
+No limit
+Mugarik ez
+Recent
+Azkenak
+Year
+Urtea
+Sorted by: 
+Ordena: 
+Clear
+Hustu
+Add all
+Gehitu
+Save
+Gorde
+Open
+Ireki
+OK
+Ados
+Delete?
+Ezabatu?
+Name: 
+Izena: 
+Not saved
+Gorde gabe
+Find a demo...
+Bilatu demo bat...
+Pick a demo from the list
+Aukeratu demo bat
+No screenshot
+Irudirik ez
+Loading...
+Kargatzen...
+by 
+egilea: 
+ by 
+ - 
+ BY 
+ - 
+ up   
+ alde   
+ so-so   
+ erdipurdi   
+ down
+ kontra
+No credits on Pouet for this production
+Pouet-ek ez du krediturik ekoizpen honetarako
+No saved playlists yet
+Ez dago gordetako zerrendarik
+Asking Pouet...
+Pouet-i galdetzen...
+Nothing with this filter
+Ezer ez iragazki honekin
+Press + on a demo to add it here
+Sakatu + demo bat gehitzeko
+Click a star to keep a demo here
+Sakatu izarra hemen gordetzeko
+Nothing downloaded yet
+Oraindik ez duzu ezer jaitsi
+Type a name and press Return
+Idatzi izena eta sakatu Return
+No connection
+Konexiorik ez
+Nothing here
+Hemen ez dago ezer
+NOW PLAYING: 
+MARTXAN: 
+PLAYING: 
+IKUSTEN: 
+UNPACKING 
+DESKONPRIMATZEN 
+LOADING 
+KARGATZEN 
+NEXT DEMO IN 
+HURRENGOA: 
+READY: 
+PREST: 
+READY (NATIVE): 
+PREST (NATIBOA): 
+DEMOSCOUT - PICK A DEMO
+DEMOSCOUT - AUKERATU DEMO BAT
+Fresh on the Amiga:   
+Amigarako berriak:   
+Welcome to DemoScout
+Ongi etorri DemoScout-era
+Downloading...
+Jaisten...
+Searching...
+Bilatzen...
+Getting the latest Amiga demos...
+Amigako azken demoak bilatzen...
+Cancelling...
+Bertan behera uzten...
+ latest Amiga productions from Pouet
+ Amigako azken ekoizpen Pouet-en
+ Amiga productions found
+ Amigako ekoizpen aurkituta
+Saved in 
+Hemen gordeta: 
+Running 
+Abiarazten: 
+The demo has finished
+Demoa amaitu da
+A demo is already running
+Badago demo bat martxan
+A demo is still running: end it before closing DemoScout
+Demo bat martxan dago oraindik: amaitu DemoScout itxi aurretik
+End the demo on screen first
+Amaitu lehenbizi pantailako demoa
+Could not start the demo
+Ezin izan da demoa abiarazi
+The demo is not there any more
+Demoa ez dago jada bere lekuan
+The drawer is not there any more
+Karpeta ez dago jada bere lekuan
+This production has no download link
+Ekoizpen honek ez du jaisteko estekarik
+Added to the playlist
+Zerrendara gehituta
+All added to the playlist
+Denak zerrendara gehituta
+: out of the playlist
+: zerrendatik kanpo
+: in your favorites
+: zure gogokoetan
+: out of your favorites
+: gogokoetatik kanpo
+Playlist started
+Zerrenda martxan
+Playlist stopped
+Zerrenda geldituta
+Playlist stopped. The demo on screen has to be ended by hand
+Zerrenda geldituta. Pantailako demoa eskuz amaitu behar da
+Playlist cleared
+Zerrenda hutsik
+Playlist deleted
+Zerrenda ezabatuta
+Playlist saved: 
+Zerrenda gordeta: 
+Playlist opened: 
+Zerrenda irekita: 
+The playlist could not be saved
+Ezin izan da zerrenda gorde
+Type a name for the playlist and press Return
+Idatzi zerrendaren izena eta sakatu Return
+That name is already used. Press Return again to replace it
+Izen hori badago. Sakatu Return berriro ordezteko
+The current list is not saved. Click again to open this one anyway
+Uneko zerrenda ez dago gordeta. Sakatu berriro hau irekitzeko
+Stop the playlist first
+Gelditu lehenbizi zerrenda
+Time is up: next demo
+Denbora amaitu da: hurrengo demoa
+The playlist stopped: none of its demos can be launched here
+Zerrenda geldituta: demo bakar bat ere ezin da hemen abiarazi
+Skipped: this demo cannot be launched here
+Saltatuta: demo hau ezin da hemen abiarazi
+Skipped: not in the lists any more
+Saltatuta: ez dago jada zerrendetan
+Skipped: no download link
+Saltatuta: ez du jaisteko estekarik
+Skipped: no connection
+Saltatuta: ez dago konexiorik
+Shuffle on
+Ausazko ordena aktibatuta
+Shuffle off
+Ausazko ordena desaktibatuta
+Scanlines off
+Scanline gabe
+Scanlines: soft
+Scanlineak: leunak
+Scanlines: strong
+Scanlineak: indartsuak
+Playlist: no time limit
+Zerrenda: denbora-mugarik gabe
+Playlist: time limit for the emulated demos
+Zerrenda: emulatutako demoen denbora-muga
+Auto: old demos and boot disks in the emulator, the rest native
+Auto: demo zaharrak eta abio-diskoak emuladorean, gainerakoak natiboan
+Native: demos take over the whole Amiga
+Natiboa: demoek Amiga osoa hartzen dute
+Emulation: demos run here, inside the player
+Emulazioa: demoak hemen ikusten dira, erreproduzigailuan
+Click the picture for the left button. Esc: stop, N: next, F: full screen
+Klik irudian: ezker botoia. Esc: gelditu, N: hurrengoa, F: pantaila osoa
+This demo asks for a faster processor: if it fails here, try Native mode
+Demo honek prozesadore azkarragoa behar du: huts egiten badu, probatu Natiboan
+This demo needs XPK, and it is not installed on this Amiga
+Demo honek XPK behar du, eta ez dago Amiga honetan instalatuta
+Log, to report problems
+Arazoen erregistroa
+On
+Bai
+XPK, for some old demos
+XPK, demo zaharretarako
+Installed
+Instalatuta
+Install
+Instalatu
+XPK is already installed
+XPK instalatuta dago
+XPK is installed
+XPK instalatu da
+Downloading XPK...
+XPK jaisten...
+LOADING XPK
+XPK JAISTEN
+INSTALLING XPK
+XPK INSTALATZEN
+The XPK package is not the expected one: nothing was changed
+XPK paketea ez da espero zena: ez da ezer aldatu
+XPK is a set of free libraries that some old demos use to unpack their files.\n\nDownload it from Aminet (about 220 KB) and install it now?
+XPK doako liburutegi batzuk dira; demo zahar batzuek fitxategiak deskonprimitzeko erabiltzen dituzte.\n\nAminet-etik jaitsi (220 KB inguru) eta orain instalatu?
+This demo needs XPK, a set of free libraries to unpack its files,\nand it is not installed on this Amiga.\n\nDownload it from Aminet (about 220 KB) and install it now?
+Demo honek XPK behar du, fitxategiak deskonprimitzeko doako liburutegiak,\neta ez dago Amiga honetan instalatuta.\n\nAminet-etik jaitsi (220 KB inguru) eta orain instalatu?
+The emulator could not start this demo
+Emuladoreak ezin izan du demo hau abiarazi
+This demo does not fit in the disk of the emulator: try it in Native mode
+Demo hau ez da emuladorearen diskoan sartzen: probatu modu natiboan
+The path of this demo is too long
+Demo honen bidea luzeegia da
+Not enough memory for the emulator
+Ez dago memoria nahikorik emuladorearentzat
+DemoUAE, the emulator, is missing from the drawer of DemoScout
+DemoUAE emuladorea falta da DemoScout-en karpetan
+Opening en.amigatronics.com in your browser
+en.amigatronics.com zure nabigatzailean irekitzen
+Our web site: https://en.amigatronics.com  (openurl.library or a browser is missing)
+Gure webgunea: https://en.amigatronics.com  (openurl.library edo nabigatzailea falta da)
+Preferences
+Hobespenak
+Language
+Hizkuntza
+Run demos in
+Ikusi demoak
+Time per demo in playlists
+Demo bakoitzaren denbora
+Emulated demos
+Emulatutako demoak
+In the window
+Leihoan
+Full screen
+Pantaila osoa
+Emulation: full screen. Esc or F goes back to the window
+Emulazioa: pantaila osoa. Esc edo F leihora itzultzeko
+The full screen could not be opened
+Ezin izan da pantaila osoa ireki
+Scanlines
+Scanlineak
+Skin
+Azala
+Default
+Arrunta
+Off
+Ez
+Soft
+Leunak
+Strong
+Indartsuak
+Visit our web site
+Bisitatu gure webgunea
+The demoscene on your Amiga, one click away.\nBrowse, download and watch demos without leaving the Workbench.
+Demoscene-a zure Amigan, klik bakarrean.\nBilatu, jaitsi eta ikusi demoak Workbench-etik irten gabe.
+Demos, pictures and credits: pouet.net and scene.org\nEmulator based on E-UAE, by Bernd Schmidt, Richard Drummond and others\nFree software, GNU General Public License
+Demoak, irudiak eta kredituak: pouet.net eta scene.org\nEmuladorea E-UAEn oinarritua: Bernd Schmidt, Richard Drummond eta beste\nSoftware librea, GNU GPL lizentzia
+This demo needs WarpOS, and it is not installed on this Amiga.\nYour PowerPC card is there: install WarpUP and try again.
+Demo honek WarpOS behar du, eta ez dago Amiga honetan instalatuta.\nPowerPC txartela badago: instalatu WarpUP eta saiatu berriro.
+This demo is for PowerPC (WarpOS), and this Amiga has no PowerPC running WarpOS.\nPiStorm cannot emulate PowerPC yet. WinUAE can, with a PowerPC card set up.
+Demo hau PowerPC-rako da (WarpOS), eta Amiga honek ez du WarpOS duen PowerPC-rik.\nPiStorm-ek ez du oraindik PowerPC emulatzen. WinUAEk bai, PowerPC txartel batekin.
+This is a PowerPC program for PowerUP, MorphOS or AmigaOS 4.\nIt cannot run on this system.
+PowerUP, MorphOS edo AmigaOS 4rako PowerPC programa da.\nEzin du sistema honetan funtzionatu.
+This disk will be recorded on the floppy in DF0:, which will be erased,\nand then the Amiga will restart. Unsaved work will be lost.\n\nPut in an 880 KB floppy without write protection.\nTo come back, take the floppy out and restart.\n\nWith a Gotek, choose a writable image, or save the ADF for its USB stick.
+Disko hau DF0:ko disketean grabatuko da, eta disketea ezabatuko da.\nGero Amiga berrabiaraziko da. Gorde gabeko lana galduko da.\n\nSartu 880 KB-ko diskete bat, idazketa-babesik gabe.\nItzultzeko, atera disketea eta berrabiarazi.\n\nGotek batekin, aukeratu idatz daitekeen irudi bat edo gorde ADFa haren USBrako.
+Save ADF
+Gorde ADFa
+Saving the ADF...
+ADFa gordetzen...
+The ADF is in the drawer of the demo
+ADFa demoaren tiraderan dago
+The ADF could not be saved: is the disk full?
+Ezin izan da ADFa gorde: diskoa beteta al dago?
+The disk of this demo could not be read
+Ezin izan da demo honen diskoa irakurri
+This disk has a special format: it can only be seen in Emulation
+Disko honek formatu berezia du: Emulazioan bakarrik ikus daiteke
+There is no floppy drive DF0: on this Amiga
+Amiga honek ez du DF0: diskete-unitaterik
+There is no floppy in DF0:\nPut one in and try again.
+Ez dago disketerik DF0:an\nSartu bat eta saiatu berriro.
+The floppy in DF0: is write protected.\nClose its tab and try again.
+DF0:ko disketea idazketaren aurka babestuta dago.\nItxi fitxa eta saiatu berriro.
+The floppy in DF0: is high density.\nUse a normal one, of 880 KB.
+DF0:ko disketea dentsitate handikoa da.\nErabili arrunt bat, 880 KB-koa.
+Cancelled: the floppy is half recorded
+Utzita: disketea erdizka geratu da
+The floppy could not be recorded: it seems damaged.\nTry another one.
+Ezin izan da disketea grabatu: hondatuta dirudi.\nSaiatu beste batekin.
+Recording the floppy: do not take it out
+Disketea grabatzen: ez atera
+RECORDING DISK
+DISKETEA GRABATZEN
+There is no Kickstart 3.x in the ROMs drawer
+Ez dago Kickstart 3.x-rik ROMs tiraderan
+There is no Kickstart 1.3 in the ROMs drawer
+Ez dago Kickstart 1.3-rik ROMs tiraderan
+This demo will be emulated on an Amiga 1200 (AGA)
+Demo hau Amiga 1200 batean emulatuko da (AGA)
+This demo will be emulated on an Amiga 500 (OCS)
+Demo hau Amiga 500 batean emulatuko da (OCS)
+This disk needs the emulator, and there is no Kickstart for it.\nPut a Kickstart 1.3 or 3.1 file in the ROMs drawer of DemoScout.
+Disko honek emuladorea behar du, eta ez dago Kickstart-ik.\nJarri Kickstart 1.3 edo 3.1 fitxategi bat DemoScout-en ROMs karpetan.
+There is no Amiga program inside this download.\nOpen its drawer to see what it brings.
+Jaitsiera honetan ez dago Amigako programarik.\nIreki bere karpeta zer dakarren ikusteko.
+PowerPC card found, but WarpOS is not installed yet.\nInstall WarpUP to run the PowerPC demos.
+PowerPC txartela badago, baina WarpOS ez dago oraindik instalatuta.\nInstalatu WarpUP PowerPC demoak ikusteko.
+No PowerPC found on this Amiga.\nPiStorm cannot emulate it yet, so real PowerPC demos will not run here.\nYou can still browse them, and the ones for 68k with a graphics card do work.
+Amiga honek ez du PowerPC-rik.\nPiStorm-ek ez du oraindik emulatzen, beraz benetako PowerPC demoak ez dira ibiliko.\nZerrendan ikus ditzakezu, eta 68k-koak txartel grafikoarekin badabiltza.
+Title
+Izena
+Group
+Taldea
+Party
+Party
+Find a group...
+Bilatu talde bat...
+Find a party...
+Bilatu party bat...
+Party and, if you like, the year: Revision 2019
+Party eta, nahi baduzu, urtea: Revision 2019
+Type the name of a group and press Return
+Idatzi talde baten izena eta sakatu Return
+Years
+Urteak
+From
+Noiztik
+To
+Noiz arte
+Any
+Edozein
+No Amiga productions by that group
+Ez dago talde horren Amiga ekoizpenik
+No Amiga productions at that party
+Ez dago Amiga ekoizpenik party horretan
+No party with that name
+Ez dago izen horretako partyrik
+Updates
+Eguneraketak
+Check now
+Bilatu orain
+Checking...
+Bilatzen...
+Up to date
+Eguneratuta
+Install version 
+Instalatu 
+Installing...
+Instalatzen...
+Restart DemoScout
+Berrabiarazi DemoScout
+ is out: you can install it in Preferences
+ eskuragarri dago: Hobespenetan instala dezakezu
+No version published yet
+Oraindik ez dago bertsiorik argitaratuta
+DemoScout is up to date
+DemoScout eguneratuta dago
+DemoScout is updated: restart it to use the new version
+DemoScout eguneratu da: berrabiarazi bertsio berria erabiltzeko
+The update is damaged: nothing was changed
+Eguneraketa hondatuta dago: ez da ezer aldatu
+Opening ko-fi.com/amigatronics in your browser. Thank you!
+ko-fi.com/amigatronics irekitzen nabigatzailean. Eskerrik asko!
+Thank you! https://ko-fi.com/amigatronics  (openurl.library or a browser is missing)
+Eskerrik asko! https://ko-fi.com/amigatronics  (openurl.library edo nabigatzailea falta da)
+The demo has finished. Average speed: 
+Demoa amaitu da. Batez besteko abiadura: 
+. It would run smoother on a Pi 4 or CM4
+. Arinago joango litzateke Pi 4 edo CM4 batekin
+Something went wrong
+Zerbaitek huts egin du
+No TCP/IP stack (bsdsocket.library)
+Ez dago TCP/IP sarerik (bsdsocket.library)
+AmiSSL 6 is not installed
+AmiSSL 6 ez dago instalatuta
+AmiSSL 6.1 or newer is needed
+AmiSSL 6.1 edo berriagoa behar da
+Out of memory
+Memoria falta da
+Cancelled
+Bertan behera
+Connection lost
+Konexioa galdu da
+The server stopped answering
+Zerbitzariak ez du erantzuten
+Incomplete download
+Jaitsiera osatu gabe
+Pouet sent an empty list
+Pouet-ek zerrenda hutsa bidali du
+No Amiga productions with that name
+Ez dago izen horretako Amiga ekoizpenik
+Production not found on Pouet
+Ekoizpena ez da Pouet-en aurkitu
+The link opens a web page, not a file
+Estekak web orri bat irekitzen du, ez fitxategi bat
+Sound in emulation
+Soinua emulazioan
+The new sound output will be used in the next demo
+Soinu-irteera berria hurrengo demoan erabiliko da
+Emulated demos will sound through AHI
+Emulatutako demoek AHI bidez joko dute
+Emulated demos will sound through Paula
+Emulatutako demoek Paula bidez joko dute
+AHI could not be used: this demo sounds through Paula
+Ezin izan da AHI erabili: demo honek Paula bidez jotzen du
+AHI is not installed on this Amiga.\nIt is only needed to play the demos through a sound card or another AHI output.\n\nDownload it from Aminet (about 800 KB) and install it now?
+AHI ez dago Amiga honetan instalatuta.\nDemoak soinu-txartel batetik edo beste AHI irteera batetik entzuteko bakarrik behar da.\n\nAminet-etik jaitsi (800 KB inguru) eta orain instalatu?
+Downloading AHI...
+AHI jaisten...
+From now on DemoScout writes down how each demo you watch in Emulation runs.\n\nPlay the demo that fails, stop it, and send the file with its name,\nfrom the Logs drawer of DemoScout, to amigatronics@amigatronics.com\n\nNothing personal is written, and nothing is sent by itself.\nWhen you finish you can turn it off here, in Preferences.
+Hemendik aurrera DemoScout-ek emulazioan ikusten duzun demo bakoitza nola doan idatziko du.\n\nJarri huts egiten duen demoa, gelditu eta bidali bere izena duen fitxategia,\nDemoScout-en Logs karpetan dagoena, amigatronics@amigatronics.com helbidera\n\nEz da ezer pertsonalik idazten, eta ezer ez da berez bidaltzen.\nAmaitzean, hemen bertan desaktiba dezakezu, Hobespenetan.
+AHI is installed: the emulated demos will sound through it
+AHI instalatuta dago: emulatutako demoek erabiliko dute
+LOADING AHI
+AHI JAISTEN
+INSTALLING AHI
+AHI INSTALATZEN
+The AHI package is not the expected one: nothing was changed
+AHI paketea ez da espero zena: ez da ezer aldatu
+There is no Kickstart 1.3 in the ROMs drawer of DemoScout.\nWithout it, this Amiga 500 demo will be emulated on an Amiga 1200,\nwhich is quite a lot slower and may look wrong.\n\nCopy the file there with any name when you can. Watch the demo anyway?
+Ez dago Kickstart 1.3rik DemoScout-en ROMs karpetan.\nHura gabe, Amiga 500eko demo hau Amiga 1200 batean emulatuko da,\naskoz motelagoa da eta gaizki ikus daiteke.\n\nKopiatu fitxategia hara, edozein izenekin, ahal duzunean. Demoa ikusi hala ere?
+. It would run faster with a Kickstart 1.3 in the ROMs drawer
+. Azkarrago joango litzateke Kickstart 1.3 batekin ROMs karpetan

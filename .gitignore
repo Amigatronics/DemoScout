@@ -1,0 +1,6 @@
+*.o
+*.elf
+o68/
+list68
+/DemoScout/DemoScout
+/DemoUAE/DemoUAE
